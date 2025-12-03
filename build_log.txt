@@ -1,0 +1,19 @@
+[36mvite v7.2.6 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32m✓[39m 3 modules transformed.
+[31m✗[39m Build failed in 373ms
+[31merror during build:
+[31m[vite:css] [postcss] Cannot find module 'tailwindcss-animate'
+Require stack:
+- C:\Users\anilk\Desktop\dat\dt mvp\event-mvp\tailwind.config.js[31m
+file: [36mC:/Users/anilk/Desktop/dat/dt mvp/event-mvp/src/index.css:undefined:NaN[31m
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1369:15)
+    at require.resolve (node:internal/modules/helpers:145:19)
+    at _resolve (C:\Users\anilk\Desktop\dat\dt mvp\event-mvp\node_modules\jiti\dist\jiti.js:1:246378)
+    at jiti (C:\Users\anilk\Desktop\dat\dt mvp\event-mvp\node_modules\jiti\dist\jiti.js:1:249092)
+    at C:\Users\anilk\Desktop\dat\dt mvp\event-mvp\tailwind.config.js:66:13
+    at evalModule (C:\Users\anilk\Desktop\dat\dt mvp\event-mvp\node_modules\jiti\dist\jiti.js:1:251913)
+    at jiti (C:\Users\anilk\Desktop\dat\dt mvp\event-mvp\node_modules\jiti\dist\jiti.js:1:249841)
+    at C:\Users\anilk\Desktop\dat\dt mvp\event-mvp\node_modules\tailwindcss\lib\lib\load-config.js:53:30
+    at loadConfig (C:\Users\anilk\Desktop\dat\dt mvp\event-mvp\node_modules\tailwindcss\lib\lib\load-config.js:55:6)
+    at getTailwindConfig (C:\Users\anilk\Desktop\dat\dt mvp\event-mvp\node_modules\tailwindcss\lib\lib\setupTrackingContext.js:74:116)[39m
